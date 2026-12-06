@@ -131,7 +131,23 @@ An end-to-end information retrieval and machine learning system designed to sear
 
 [**Explore Repository →**](https://github.com/patilmrugesh/sentiment_analysis)
 
+### 05. Evolvia CareerTwin AI — Personalized Career Guidance & Skill Assessment
 
+I built Evolvia around a simple idea. Two students aiming for the same role can need very different learning plans. Evolvia assesses each student’s skills, compares the results with the requirements of their target role, and uses the gaps to build a personal roadmap.
+
+**Engineering Highlights**
+
+- Built skill assessments with per-skill scores and answer explanations so students can see which topics need work.
+- Designed the career-matching logic to distinguish an unassessed skill from a measured score of zero. A role receives a match score only when enough of its required skills have been assessed.
+- Used each student’s latest validated score for each skill, so reassessing one topic preserves their results in other areas.
+- Generated roadmap tasks, learning resources, and tutoring prompts for specific skill gaps. Students can mark a task ready for reassessment, while assessed performance determines whether they meet the role’s requirement.
+- Protected assessment submissions against concurrent updates and enforced student ownership of profiles, results, and roadmaps.
+
+**Stack:** `Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `React` `TypeScript` `Tailwind CSS` `Docker`
+
+[**Explore Repository →**](https://github.com/patilmrugesh/evolvia-careertwin-ai)
+
+---
 ---
 
 ## Current Focus
